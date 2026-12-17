@@ -13,6 +13,8 @@ Ward-Beck Systems M521A, 1982|15. Wiki page: [M521A on WBSps.ca](https://wardbec
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1982 - M521A - p6.jpg](MANUALS/1982%20-%20M521A%20-%20p6.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
